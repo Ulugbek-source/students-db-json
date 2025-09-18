@@ -1,0 +1,44 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "firstName": "Hamroz",
+      "lastName": "Nuriddinov",
+      "age": "19",
+      "study": "OZMU",
+      "region": "Samarqand"
+    },
+    {
+      "id": "2",
+      "firstName": "Abdulla",
+      "lastName": "Sultonmurodov",
+      "age": "27",
+      "study": "Najot ta'lim",
+      "region": "Toshkent"
+    },
+    {
+      "id": "5fae",
+      "firstName": "Ulugbek",
+      "lastName": "Rahmatillaev",
+      "age": "20",
+      "study": "Najot talim",
+      "region": "Toshkent"
+    },
+    {
+      "id": "b1db",
+      "firstName": "West",
+      "lastName": "wester",
+      "age": "32",
+      "study": "Univer",
+      "region": "Toshkent"
+    },
+    {
+      "id": "a84d",
+      "firstName": "dexter",
+      "lastName": "dexter",
+      "age": "34",
+      "study": "univer",
+      "region": "Toshkent"
+    }
+  ]
+}
